@@ -15,6 +15,7 @@ title: "소개"
       <li><span>Blog </span><a href="https://blog.naver.com/sayagg__"> sayagg__</a></li>
       <li><span>Instagram </span><a href="https://www.instagram.com/oroyo__/"> @oroyo__</a></li>
       <li><span>관심 분야 </span>컴퓨터 비전</li>
+      <li><span>연구실 </span>VILab 학부연구생</li>
     </ul>
   </div>
 </div>
